@@ -1,0 +1,6 @@
+
+/* Extra shared component styles */
+.notification-empty{padding:20px 10px;text-align:center;color:#777;font-size:13px}
+.track-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.track-actions .btn{padding:9px 14px;font-size:12px}
+.account-note{font-size:12px;color:#777;line-height:1.6}

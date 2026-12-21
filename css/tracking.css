@@ -1,0 +1,6 @@
+
+/* Delivery tracking page */
+.tracking-intro{display:flex;justify-content:space-between;align-items:end;gap:15px;flex-wrap:wrap}
+.tracking-filter{border:1px solid #eee7dc;border-radius:99px;padding:10px 14px;background:#fff}
+.track-card h3{margin:7px 0}
+.track-step span{display:block}
